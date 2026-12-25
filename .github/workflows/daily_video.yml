@@ -8,11 +8,11 @@ on:
         required: false
         default: ""
       tone_override:
-        description: "Tone (optional, e.g. 'eerie and slow-burning')"
+        description: "Tone (optional)"
         required: false
         default: ""
       your_take:
-        description: "Your own opinion to build the video around (optional, recommended)"
+        description: "Your own opinion to build the video around (optional)"
         required: false
         default: ""
 
@@ -27,10 +27,13 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: dr-hugh-new-repo
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.ref }}  # newest history, even if this run was queued
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v7
         with:
@@ -45,7 +48,7 @@ jobs:
       - name: Cache voice model
         uses: actions/cache@v6
         with:
-          path: models
+          path: dr-hugh-new-repo/models
           key: kokoro-v1.0
 
       - name: Install Python packages
@@ -69,12 +72,11 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: video-${{ github.run_number }}
-          path: output/
+          path: dr-hugh-new-repo/output/
           retention-days: 3
           compression-level: 0
           if-no-files-found: error
 
-      # Runs only after a successful upload, so failed runs do not burn a topic.
       - name: Save topic memory
         run: |
           git config user.name "video-bot"
@@ -93,6 +95,6 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: error-log-${{ github.run_number }}
-          path: run.log
+          path: dr-hugh-new-repo/run.log
           retention-days: 3
           if-no-files-found: ignore
