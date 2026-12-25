@@ -1,1 +1,15 @@
-{"videos": []}
+{
+ "videos": [
+  {
+   "title": "Why Can't You Tickle Yourself? Dr. Hugh Solves the Body's Weirdest Mystery",
+   "slug": "why-can-t-you-tickle-yourself",
+   "core_subject": "Sensory Prediction Attenuation",
+   "angle": "Dr. Hugh attempts to prank his own nervous system, uncovering how the cerebellum acts like an internal spoiler alert that cancels sensations your brain knows are coming.",
+   "framework": "detective",
+   "hook_style": "caught_in_the_act",
+   "category": "phones and gadgets",
+   "duration_seconds": 593,
+   "date": "2026-12-25"
+  }
+ ]
+}
