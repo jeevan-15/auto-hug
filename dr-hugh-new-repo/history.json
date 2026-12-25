@@ -1,0 +1,34 @@
+{
+ "videos": [
+  {
+   "title": "Why Nature Rhymes: The Eerie Symmetry of Physical Laws",
+   "slug": "why-nature-rhymes-the-eerie-symmetry-of-physical-laws",
+   "core_subject": "Universal Physical Patterns",
+   "angle": "Investigating why vastly different phenomena in physics share the same mathematical equations, suggesting a hidden, underlying structure to reality.",
+   "framework": "mystery_case_file",
+   "hook_style": "shocking_number",
+   "duration_seconds": 618,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Why Your Brain Cancels Your Own Touch",
+   "slug": "why-your-brain-cancels-your-own-touch",
+   "core_subject": "Cerebellar Sensory Attenuation",
+   "angle": "Examining how the cerebellum uses predictive motor signals to mute predictable self-touch while amplifying unexpected external stimuli.",
+   "framework": "hidden_mechanism",
+   "hook_style": "cold_open",
+   "duration_seconds": 653,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "The Doorway Effect: Why Moving Rooms Erases Memory",
+   "slug": "the-doorway-effect-why-moving-rooms-erases-memory",
+   "core_subject": "Event Boundary Effect",
+   "angle": "Explore memory architecture to reveal that forgetting why you entered a room is a feature of working memory compartmentalization, not a cognitive glitch.",
+   "framework": "detective_trail",
+   "hook_style": "you_are_there",
+   "duration_seconds": 616,
+   "date": "2026-12-24"
+  }
+ ]
+}
